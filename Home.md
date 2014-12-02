@@ -18,7 +18,7 @@ Shadowsocks流量管理脚本
 
 或者：
 
-    wget https://github.com/hellofwy/ss-bash/archive/v1.0-beta.1.tar.gz
+    wget https://github.com/hellofwy/ss-bash/archive/v1.0-beta.2.tar.gz
 
 ### 首次运行时，先新建用户
 例如新用户端口为8388，密码为passwd，流量限制为10GB，执行：
