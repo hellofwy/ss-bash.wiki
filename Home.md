@@ -8,7 +8,7 @@ Shadowsocks流量管理脚本
 * Linux（推荐Debian 7，其它系统未测试）
 
 # 工作原理
-不同的用户分配不同端口，使用iptables规则记录各端口的流量
+不同的用户分配不同端口，使用iptables规则获取各端口的流量，脚本循环运行，在固定时间间隔根据iptables结果统计流量使用情况，并在流量超过限制时，添加对应端口的iptables reject规则以禁用端口。
 
 # 使用说明
 
@@ -82,6 +82,7 @@ Shadowsocks流量管理脚本
 * ssmlt.template - ssserver的配置文件
 
 程序运行后，会产生以下文件：
+* ssmlt.json - 根据用户列表和ssmlt.template生成的ssserver实际使用的配置文件
 
 * ssusers - 用户列表，包括端口、密码、流量限制参数。ssadmin.sh showpw 命令，显示该文件内容。
 
